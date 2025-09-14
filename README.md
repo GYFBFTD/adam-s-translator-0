@@ -1,0 +1,1 @@
+# adam-s-translator-0
